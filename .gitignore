@@ -1,1 +1,51 @@
-/contacts.txt
+# Dependencies
+node_modules/
+.pnpm-store/ # If using pnpm
+jspm_packages/ # If using jspm
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build artifacts
+dist/
+build/
+out/
+es/
+lib/
+tmp/
+
+# Editor/IDE specific files
+.vscode/ # VS Code settings, but consider if team-wide settings are beneficial
+.idea/ # IntelliJ IDEA
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test coverage reports
+coverage/
+
+# Database files
+*.sqlite
+*.sqlite3
+/data/*.db # Example for a specific database file
+
+# Uploaded files (if applicable)
+/uploads/
+
+# Other temporary files
+*.bak
+*.swp
+*~
